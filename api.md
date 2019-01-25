@@ -105,3 +105,13 @@ Static Constants:
   * `Error.INVALID_REQUEST` = **-32600**
   * `Error.PARSE_ERROR` = **-32700**
   * `Error.TIMED_OUT` = **-32001**
+
+[objects]: docs/specifications.md#list-of-objects
+[comunication]: docs/specifications.md#comunication
+[createRequest]: docs/api.md#rpiecy.createRequest
+[createResponse]: docs/api.md#rpiecy.createResponse
+[rpiecy.Request]: docs/api.md#rpiecy.Request
+[rpiecy.Response]: docs/api.md#rpiecy.Response
+[rpiecy.Notification]: docs/api.md#rpiecy.Notification
+[rpiecy.Error]: docs/api.md#rpiecy.Error
+[rpiecy.Comunication]: docs/api.md#rpiecy.Comunication
